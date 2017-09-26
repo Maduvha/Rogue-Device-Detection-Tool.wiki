@@ -21,9 +21,9 @@ The tool was fully developed on a machine using Windows 7 operating system.
 * [RDDT Source Code](https://github.com/Maduvha/Rogue-Device-Detection-Tool.git)
 
 ## _**System Architecture**_
-* [System Architecture Image](https://github.com/Maduvha/Rogue-Device-Detection-Tool/sysarchi.png)
+* [System Architecture Image](https://github.com/Maduvha/Rogue-Device-Detection-Tool/blob/master/sysarchi.png)
 
 ## _**System Usage Architecture**_
-* [System Usage Architecture Image](https://github.com/Maduvha/Rogue-Device-Detection-Tool/sysusage.png)
+* [System Usage Architecture Image](https://github.com/Maduvha/Rogue-Device-Detection-Tool/blob/master/sysusage.png)
 
 ## _**System Activity Diagram**_
