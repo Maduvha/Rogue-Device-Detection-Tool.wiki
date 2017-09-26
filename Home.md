@@ -3,8 +3,19 @@ Welcome to the Rogue-Device-Detection-Tool wiki!
 # **Rogue-Device-Detection-Tool (RDDT)**
 
 The RDDT is a network scanning tool that scans the network identifying all connected devices on the network.
+The tool was fully developed on a machine using Windows 7 operating system. 
 
 ## _**Getting Started**_
+
+## _**Framework Used**_
+* Python Django
+
+
+## _**Technologies Used**_
+* [Nmap] (https://nmap.org/book/inst-windows.html)
+* [PHP] (https://www.sitepoint.com/how-to-install-php-on-windows/) 
+* [Python] (https://github.com/BurntSushi/nfldb/wiki/Python-&-pip-Windows-installation)
+* [XAMMP] (https://www.apachefriends.org/download.html)
 
 ## _**Download Source Code**_
 [WDMS Source Code](https://github.com/Maduvha/Rogue-Device-Detection-Tool.git)
