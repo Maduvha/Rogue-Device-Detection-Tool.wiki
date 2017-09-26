@@ -1,4 +1,4 @@
-Welcome to the Rogue-Device-Detection-Tool wiki!
+![sysarch](https://github.com/Maduvha/Rogue-Device-Detection-Tool.git/sysarchi.png)Welcome to the Rogue-Device-Detection-Tool wiki!
 
 # **Rogue-Device-Detection-Tool (RDDT)**
 
