@@ -10,7 +10,6 @@ The tool was fully developed on a machine using Windows 7 operating system.
 ## _**Framework Used**_
 * Python Django
 
-
 ## _**Technologies Used**_
 * [Nmap] (https://nmap.org/book/inst-windows.html)
 * [PHP] (https://www.sitepoint.com/how-to-install-php-on-windows/) 
