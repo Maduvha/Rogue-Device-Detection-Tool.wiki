@@ -24,5 +24,6 @@ The tool was fully developed on a machine using Windows 7 operating system.
 * [sysarchi](https://github.com/Maduvha/Rogue-Device-Detection-Tool.wiki.git/sysarchi.png)
 
 ## _**System Usage Architecture**_
+* [sysusage](https://github.com/Maduvha/Rogue-Device-Detection-Tool.wiki.git/sysusage.png)
 
 ## _**System Activity Diagram**_
