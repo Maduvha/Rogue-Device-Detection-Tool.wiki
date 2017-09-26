@@ -16,7 +16,13 @@ The tool was fully developed on a machine using Windows 7 operating system.
 * [PHP] (https://www.sitepoint.com/how-to-install-php-on-windows/) 
 * [Python] (https://github.com/BurntSushi/nfldb/wiki/Python-&-pip-Windows-installation)
 * [XAMMP] (https://www.apachefriends.org/download.html)
+* [Sigma.js] (http://sigmajs.org/)
 
 ## _**Download Source Code**_
 * [RDDT Source Code](https://github.com/Maduvha/Rogue-Device-Detection-Tool.git)
 
+## _**System Architecture**_
+
+## _**System Usage Architecture**_
+
+## _**System Activity Diagram**_
