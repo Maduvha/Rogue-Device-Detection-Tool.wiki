@@ -23,7 +23,12 @@ The tool was fully developed on a machine using Windows 7 operating system.
 ## _**System Architecture**_
 * [System Architecture Image](https://github.com/Maduvha/Rogue-Device-Detection-Tool/blob/master/sysarchi.png)
 
+The application layer represents the RDDT’s interface which will be used to display the device details, allowing a user to add a device and viewing the network topology. The business layer controls the communication between the application layer and the database access layer. This allows for sending and retrieving data between the application layer and the data access layer. The data access layer displays the database wherein the all information is stored and retrieved from.
+
 ## _**System Usage Architecture**_
 * [System Usage Architecture Image](https://github.com/Maduvha/Rogue-Device-Detection-Tool/blob/master/sysusage.png)
+
+Upon execution of the command, data that has been generated will be displayed onto the terminal and an xml file will be generated. The data that is generated and displayed is simultaneously stored onto the database. The user will be able to view the data that has been generated on the RDDT web page. A user will be able to add a device manually on the web page.
+
 
 ## _**System Activity Diagram**_
