@@ -18,5 +18,5 @@ The tool was fully developed on a machine using Windows 7 operating system.
 * [XAMMP] (https://www.apachefriends.org/download.html)
 
 ## _**Download Source Code**_
-[WDMS Source Code](https://github.com/Maduvha/Rogue-Device-Detection-Tool.git)
+* [RDDT Source Code](https://github.com/Maduvha/Rogue-Device-Detection-Tool.git)
 
