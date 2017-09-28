@@ -41,23 +41,23 @@ This figure identifies the functions and processes that occur during the functio
 The following represents the execution of commands and scripts that are used to run the RDDT.
 
 * Execute Manager Script
- 
+This script will render a url link that can be used to access the web interface.
 `$python manage.py runserver`
 
 * Execute Scan Network Script 
-
+This script stores a devices information onto a xml file.
 `$python ScanNetwork.py`
 
 * Execute Devices Script
-
+This script stores device name and device status.
 `$python devices.py`
 
 * Execute Port Scanner Script
-
+This script scans the ports that are open/closed on a device.
 `$python portscanner.py`
 
 * Execute Create Json Script
-
+This script creates a json that is used to display the network topology.
 `$python createjson.py`
 
 ## _**Script Execution Sequence**_
