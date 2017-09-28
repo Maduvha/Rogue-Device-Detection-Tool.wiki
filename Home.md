@@ -48,27 +48,28 @@ The following represents the execution of commands and scripts that are used to 
 
 * Execute Scan Network Script 
 
-'$python ScanNetwork.py'
+`$python ScanNetwork.py`
 
 * Execute Devices Script
 
-'$python devices.py'
+`$python devices.py`
 
 * Execute Port Scanner Script
 
-'$python portscanner.py'
+`$python portscanner.py`
 
 * Execute Create Json Script
 
-'$python createjson.py'
+`$python createjson.py`
 
 ## _**Script Execution Sequence**_
 
+The following section gives a representation of how the scripts are execute in sequential form.
 
-1. '$python manage.py runserver'
-2. '$python ScanNetwork.py'
-3. '$python devices.py'
-4. '$python portscanner.py'
-5. '$python devices.py'
-6. '$python createjson.py'
+1. `$python manage.py runserver`
+2. `$python ScanNetwork.py`
+3. `$python devices.py`
+4. `$python portscanner.py`
+5. `$python devices.py`
+6. `$python createjson.py`
 
