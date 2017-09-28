@@ -33,7 +33,7 @@ Upon execution of the command, data that has been generated will be displayed on
 
 
 ## _**System Activity Diagram**_
-
+* [System Activity Image](https://github.com/Maduvha/Rogue-Device-Detection-Tool/blob/master/sysart.png)
 This figure identifies the functions and processes that occur during the functioning of the system. These functions include scanning the network, saving data into xml file, storing and retrieving data from that database and the requests and responses made to and from the RDDT webpage.
 
 ## _**Basic Usage**_
