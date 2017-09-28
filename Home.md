@@ -36,8 +36,6 @@ Upon execution of the command, data that has been generated will be displayed on
 
 This figure identifies the functions and processes that occur during the functioning of the system. These functions include scanning the network, saving data into xml file, storing and retrieving data from that database and the requests and responses made to and from the RDDT webpage.
 
-## _**Installation**_
-
 ## _**Basic Usage**_
 
 The following represents the execution of commands and scripts that are used to run the RDDT.
