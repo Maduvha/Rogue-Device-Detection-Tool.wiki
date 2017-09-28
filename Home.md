@@ -38,3 +38,6 @@ This figure identifies the functions and processes that occur during the functio
 ## _**Installation**_
 
 ## _**Basic Usage**_
+
+* Run Project 
+`$python manage.py runserver`
